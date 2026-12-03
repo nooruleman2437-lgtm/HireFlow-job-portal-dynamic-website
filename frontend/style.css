@@ -1,0 +1,824 @@
+/* =========================
+   GENERAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --rose: #BD7F7D;
+    --peach: #FFB99D;
+    --gold: #C99F60;
+    --light: #FFF5EF;
+    --white: #FFFFFF;
+    --dark: #292323;
+    --gray: #777777;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--light);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+.navbar {
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: var(--rose);
+}
+
+.logo i {
+    color: var(--gold);
+}
+
+.navbar nav {
+    display: flex;
+    gap: 35px;
+}
+
+.navbar nav a {
+    color: #655B56;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+    color: var(--rose);
+}
+
+.login-btn {
+    background: var(--peach);
+    border: none;
+    color: var(--dark);
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background: var(--gold);
+    color: white;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.primary-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: white;
+    padding: 14px 27px;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: var(--rose);
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    display: inline-block;
+    border: 2px solid var(--rose);
+    color: var(--rose);
+    padding: 12px 27px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.secondary-btn:hover {
+    background: var(--rose);
+    color: white;
+}
+
+.apply-btn {
+    display: inline-block;
+    background: var(--rose);
+    color: white;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 25px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.apply-btn:hover {
+    background: var(--gold);
+}
+
+.full-btn {
+    width: 100%;
+    margin-top: 15px;
+}
+
+
+/* =========================
+   HOME HERO SECTION
+========================= */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 90px 10%;
+    min-height: 550px;
+    gap: 40px;
+    background: linear-gradient(
+        120deg,
+        #FFF5EF,
+        #FFD0BC
+    );
+}
+
+.hero-content {
+    max-width: 580px;
+}
+
+.small-heading,
+.section-heading span,
+.page-banner span {
+    color: var(--gold);
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--rose);
+}
+
+.hero-content > p {
+    color: var(--gray);
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.hero-stats {
+    display: flex;
+    gap: 45px;
+    margin-top: 45px;
+}
+
+.hero-stats h2 {
+    color: var(--rose);
+    font-size: 27px;
+}
+
+.hero-stats p {
+    color: var(--gray);
+    font-size: 13px;
+}
+
+
+/* Hero Illustration */
+
+.hero-image {
+    position: relative;
+    width: 400px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.image-circle {
+    width: 330px;
+    height: 330px;
+    border-radius: 50%;
+    background: var(--rose);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 20px 50px rgba(189,127,125,0.3);
+}
+
+.image-circle i {
+    font-size: 150px;
+    color: white;
+}
+
+.floating-card {
+    position: absolute;
+    background: white;
+    padding: 15px 20px;
+    border-radius: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.floating-card i {
+    color: var(--gold);
+    margin-right: 8px;
+}
+
+.card-one {
+    top: 70px;
+    right: -10px;
+}
+
+.card-two {
+    bottom: 70px;
+    left: -20px;
+}
+
+
+/* =========================
+   FEATURED JOBS
+========================= */
+
+.featured-section,
+.jobs-section {
+    padding: 80px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    margin: 10px 0;
+}
+
+.section-heading p {
+    color: var(--gray);
+}
+
+.job-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.job-card {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.job-card:hover,
+.vacancy-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(189,127,125,0.15);
+}
+
+.job-icon {
+    width: 55px;
+    height: 55px;
+    background: #FFE5D9;
+    color: var(--rose);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.job-card h3 {
+    margin-bottom: 5px;
+}
+
+.job-card > p {
+    color: var(--gray);
+}
+
+.job-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+    font-size: 13px;
+    color: var(--gray);
+}
+
+.job-info i {
+    color: var(--gold);
+}
+
+.center-button {
+    text-align: center;
+    margin-top: 40px;
+}
+
+
+/* =========================
+   PAGE BANNER
+========================= */
+
+.page-banner {
+    text-align: center;
+    padding: 65px 20px;
+    background: linear-gradient(
+        120deg,
+        #FFD0BC,
+        #F5B4A8
+    );
+}
+
+.page-banner h1 {
+    font-size: 40px;
+    margin: 12px 0;
+}
+
+.page-banner p {
+    color: #67534C;
+}
+
+
+/* =========================
+   JOB SEARCH
+========================= */
+
+.search-section {
+    display: flex;
+    gap: 15px;
+    max-width: 950px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.search-section input,
+.search-section select {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid #E8D6CC;
+    border-radius: 10px;
+    outline: none;
+    background: white;
+    font-size: 14px;
+}
+
+.search-section input:focus,
+.search-section select:focus {
+    border-color: var(--rose);
+}
+
+
+/* =========================
+   JOB VACANCY CARDS
+========================= */
+
+.jobs-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.vacancy-card {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.vacancy-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.job-type {
+    background: #FFE7DC;
+    color: var(--rose);
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.vacancy-card h2 {
+    font-size: 23px;
+    margin: 5px 0;
+}
+
+.company-name {
+    color: var(--gold);
+    font-weight: bold;
+}
+
+.job-description {
+    color: var(--gray);
+    margin: 15px 0;
+}
+
+.vacancy-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 13px;
+    background: #FFF5EF;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 13px;
+}
+
+.vacancy-details i {
+    color: var(--rose);
+    margin-right: 5px;
+}
+
+.vacancy-card h4 {
+    margin-top: 20px;
+}
+
+.requirements {
+    padding-left: 22px;
+    margin-top: 10px;
+    color: var(--gray);
+    font-size: 14px;
+}
+
+.requirements li {
+    margin-bottom: 6px;
+}
+
+.no-jobs {
+    text-align: center;
+    color: var(--rose);
+    font-weight: bold;
+    padding: 25px;
+}
+
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    padding: 80px 10%;
+}
+
+.contact-info h2,
+.contact-form-box h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.contact-info > p {
+    color: var(--gray);
+    margin-bottom: 30px;
+}
+
+.contact-item {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.contact-item > i {
+    width: 50px;
+    height: 50px;
+    background: #FFE4D7;
+    color: var(--rose);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 20px;
+}
+
+.contact-item p {
+    color: var(--gray);
+}
+
+.contact-info h3 {
+    margin-top: 35px;
+    margin-bottom: 20px;
+}
+
+
+/* Social Media */
+
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-links a {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--rose);
+    color: white;
+    border-radius: 50%;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: var(--gold);
+    transform: translateY(-5px);
+}
+
+
+/* Contact Form */
+
+.contact-form-box {
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+}
+
+.contact-form-box label,
+.login-box label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.contact-form-box input,
+.contact-form-box textarea,
+.login-box input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #E8D6CC;
+    border-radius: 9px;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.contact-form-box input:focus,
+.contact-form-box textarea:focus,
+.login-box input:focus {
+    border-color: var(--rose);
+}
+
+.contact-form-box textarea {
+    resize: vertical;
+}
+
+
+/* =========================
+   LOGIN MODAL
+========================= */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-box {
+    position: relative;
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    animation: popup 0.3s ease;
+}
+
+@keyframes popup {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.close-modal {
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    background: none;
+    border: none;
+    font-size: 30px;
+    color: var(--rose);
+}
+
+.login-icon {
+    font-size: 55px;
+    color: var(--rose);
+    margin-bottom: 10px;
+}
+
+.login-box > p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #292323;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer h2 {
+    color: var(--peach);
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #D0C5C1;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 900px) {
+
+    .hero {
+        padding: 60px 6%;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-image {
+        width: 300px;
+        height: 300px;
+    }
+
+    .image-circle {
+        width: 250px;
+        height: 250px;
+    }
+
+    .image-circle i {
+        font-size: 110px;
+    }
+
+    .job-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-section {
+        padding: 60px 6%;
+        gap: 25px;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 18px;
+        padding: 18px 5%;
+    }
+
+    .navbar nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 20px;
+        font-size: 13px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .login-btn {
+        padding: 10px 16px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-buttons,
+    .hero-stats {
+        justify-content: center;
+    }
+
+    .hero-stats {
+        gap: 20px;
+    }
+
+    .hero-image {
+        margin-top: 20px;
+    }
+
+    .floating-card {
+        font-size: 11px;
+        padding: 10px;
+    }
+
+    .job-container,
+    .jobs-list,
+    .contact-section {
+        grid-template-columns: 1fr;
+    }
+
+    .search-section {
+        flex-direction: column;
+    }
+
+    .section-heading h2,
+    .page-banner h1 {
+        font-size: 29px;
+    }
+
+    .featured-section,
+    .jobs-section {
+        padding: 55px 6%;
+    }
+
+    .contact-section {
+        padding: 50px 6%;
+    }
+
+    .vacancy-details {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form-box {
+        padding: 25px;
+    }
+
+}

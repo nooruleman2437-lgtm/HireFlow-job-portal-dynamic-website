@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HireFlow - Job Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        <i class="fas fa-briefcase"></i> HireFlow
+    </a>
+
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="jobs.html">Find Jobs</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <button class="login-btn" id="loginBtn">
+        <i class="fas fa-user"></i> Login
+    </button>
+
+</header>
+
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="small-heading">
+            YOUR CAREER STARTS HERE
+        </span>
+
+        <h1>
+            Find Your Dream Job
+            <span>Build Your Future</span>
+        </h1>
+
+        <p>
+            Discover thousands of job opportunities.
+            Connect with top companies and take the next
+            step in your professional career.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="jobs.html" class="primary-btn">
+                Explore Jobs <i class="fas fa-arrow-right"></i>
+            </a>
+
+            <a href="contact.html" class="secondary-btn">
+                Contact Us
+            </a>
+
+        </div>
+
+        <div class="hero-stats">
+
+            <div>
+                <h2>500+</h2>
+                <p>Available Jobs</p>
+            </div>
+
+            <div>
+                <h2>200+</h2>
+                <p>Companies</p>
+            </div>
+
+            <div>
+                <h2>1K+</h2>
+                <p>Job Seekers</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+
+        <div class="image-circle">
+            <i class="fas fa-user-tie"></i>
+        </div>
+
+        <div class="floating-card card-one">
+            <i class="fas fa-check-circle"></i>
+            New Opportunities
+        </div>
+
+        <div class="floating-card card-two">
+            <i class="fas fa-star"></i>
+            Find Your Career
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Featured Jobs -->
+
+<section class="featured-section">
+
+    <div class="section-heading">
+
+        <span>CAREER OPPORTUNITIES</span>
+
+        <h2>Featured Jobs</h2>
+
+        <p>Explore the latest opportunities from top companies.</p>
+
+    </div>
+
+    <div class="job-container">
+
+        <div class="job-card">
+
+            <div class="job-icon">
+                <i class="fas fa-code"></i>
+            </div>
+
+            <h3>Frontend Developer</h3>
+
+            <p>Tech Solutions</p>
+
+            <div class="job-info">
+                <span><i class="fas fa-location-dot"></i> Remote</span>
+                <span><i class="fas fa-money-bill"></i> $800/month</span>
+            </div>
+
+            <a href="jobs.html" class="apply-btn">
+                View Details
+            </a>
+
+        </div>
+
+
+        <div class="job-card">
+
+            <div class="job-icon">
+                <i class="fas fa-palette"></i>
+            </div>
+
+            <h3>Graphic Designer</h3>
+
+            <p>Creative Studio</p>
+
+            <div class="job-info">
+                <span><i class="fas fa-location-dot"></i> Lahore</span>
+                <span><i class="fas fa-money-bill"></i> $600/month</span>
+            </div>
+
+            <a href="jobs.html" class="apply-btn">
+                View Details
+            </a>
+
+        </div>
+
+
+        <div class="job-card">
+
+            <div class="job-icon">
+                <i class="fas fa-database"></i>
+            </div>
+
+            <h3>Backend Developer</h3>
+
+            <p>Digital World</p>
+
+            <div class="job-info">
+                <span><i class="fas fa-location-dot"></i> Remote</span>
+                <span><i class="fas fa-money-bill"></i> $1000/month</span>
+            </div>
+
+            <a href="jobs.html" class="apply-btn">
+                View Details
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="center-button">
+        <a href="jobs.html" class="primary-btn">
+            View All Jobs
+        </a>
+    </div>
+
+</section>
+
+
+<!-- Login Modal -->
+
+<div class="modal" id="loginModal">
+
+    <div class="login-box">
+
+        <button class="close-modal" id="closeModal">
+            &times;
+        </button>
+
+        <div class="login-icon">
+            <i class="fas fa-user-circle"></i>
+        </div>
+
+        <h2>Welcome Back!</h2>
+
+        <p>Login to continue your career journey.</p>
+
+        <form id="loginForm">
+
+            <label>Email Address</label>
+
+            <input type="email"
+            id="loginEmail"
+            placeholder="Enter your email"
+            required>
+
+            <label>Password</label>
+
+            <input type="password"
+            id="loginPassword"
+            placeholder="Enter your password"
+            required>
+
+            <button type="submit" class="primary-btn full-btn">
+                Login Now
+            </button>
+
+        </form>
+
+        <p id="loginMessage"></p>
+
+    </div>
+
+</div>
+
+
+<!-- Footer -->
+
+<footer>
+
+    <h2>HireFlow</h2>
+
+    <p>Connecting talent with opportunities.</p>
+
+    <p>© 2026 HireFlow. All Rights Reserved.</p>
+
+</footer>
+
+
+<script src="home.js"></script>
+
+</body>
+</html>
